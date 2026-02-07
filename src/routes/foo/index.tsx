@@ -7,15 +7,13 @@ export default component$(() => {
   const someText = useSignal("");
   return (
     <div>
-      <form preventdefault:submit>
-        <div class="grid w-100 grid-cols-2 items-center justify-center gap-4">
+      <form>
+        <div>
           <SignalSpan value={someText} />
           <button type="submit">Submit</button>
         </div>
       </form>
-      <Link class="col-span-2" href="/">
-        <button>Back</button>
-      </Link>
+      <Link href="/"><button>Back</button></Link>
     </div>
   );
 });
